@@ -1,0 +1,7 @@
+# Copy to .env and fill in real values
+SERVER_NAME="MyServer"
+WORLD_NAME="MyWorld"
+SERVER_PASSWORD="change-me"   # min 5 chars, must not contain SERVER_NAME
+SERVER_PORT=0000
+SERVER_PUBLIC=0               # 1 = show in public server list
+VALHEIM_DIR="path/to/valheim"  # path to Valheim installation
